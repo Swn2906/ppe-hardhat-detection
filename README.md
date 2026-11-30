@@ -1,4 +1,4 @@
-# PPE Compliance — Take-Home Submission
+# PPE Compliance
 
 Two-arm comparison for hard-hat compliance detection on the Hard Hat
 Workers v10 dataset. **Arm 1**: direct 2-class detection (RF-DETR).
